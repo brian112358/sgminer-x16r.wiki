@@ -1,0 +1,13 @@
+# Troubleshooting
+
+Before you do any of the below, check out the [Getting Started](https://github.com/brian112358/sgminer-x16r/wiki/Getting-Started) page to get the latest release and set up the example startup script.
+
+Below are some common issues when running sgminer-x16r and some possible solutions. Feel free to update this page if you've had a different issue or solution.
+
+Before you do anything else, add a `-L log.txt` argument to your startup command. This will enable logging, which can be very useful in debugging the problem.
+
+### sgminer immediately closes after running the startup script
+- If you have an integrated GPU, you might need to set the OpenCL platform to 1 or 2 using `--gpu-platform=N`
+
+### Hashrates are much lower than I'm expecting
+- Try playing around with the intensity value `-I=N`. Typically, an intensity of 18-20 should be fine, but try lowering this value until you get something stable, then increasing it incrementally.
