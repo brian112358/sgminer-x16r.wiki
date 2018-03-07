@@ -16,12 +16,18 @@ setx GPU_MAX_HEAP_SIZE=100
 
 :: Set the pool, username, and port here. All three arguments are required.
 sgminer.exe -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 18
-:: Notes:
-:: - Intensities of 18-20 usually work fine. Feel free to tweak it to your liking.
-::   Note that higher intensities can sometimes lower your hashrate, since it
-::   creates more work units at once; after a certain point, the work units take
-::   longer to return and this will actually decrease your hashrate.
-:: - If you have an integrated GPU, you might have to set the OpenCL platform
-::   correctly using --gpu-platform. --gpu-platform=1 usually works here if the
-::   default isn't working.
 ```
+
+Linux example startup script:
+
+```
+#!/bin/bash
+export GPU_FORCE_64BIT_PTR=1
+export GPU_USE_SYNC_OBJECTS=1
+export GPU_MAX_ALLOC_PERCENT=100
+export GPU_SINGLE_ALLOC_PERCENT=100
+export GPU_MAX_HEAP_SIZE=100
+./sgminer -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 18
+```
+
+If you're having trouble starting up sgminer with these scripts, check out the [Troubleshooting](https://github.com/brian112358/sgminer-x16r/wiki/Troubleshooting) section.
