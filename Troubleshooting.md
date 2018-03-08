@@ -10,7 +10,7 @@ Before you do anything else, add a `-L log.txt` argument to your startup command
 - If you have an integrated GPU, you might need to set the OpenCL platform to AMD by setting `--gpu-platform=N` to 1 or 2
 - You need to install the [MSVC 2017 x86 redistributables](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) if you don't have it installed.
 
-### "All devices diabled, cannot mine!"
+### All devices diabled, cannot mine!
 - Try setting the OpenCL platform to AMD by setting `--gpu-platform=N` to 1 or 2
 
 ### Hashrates are much lower than I'm expecting
