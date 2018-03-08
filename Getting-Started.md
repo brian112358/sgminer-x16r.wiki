@@ -1,6 +1,8 @@
 # Download and Installation
 
-To get started using sgminer-x16r, head over [here](https://github.com/brian112358/sgminer-x16r/releases) and grab the latest release for Windows. Or if you're on Linux, you can `git clone` this repo and build it yourself!
+To get started using sgminer-x16r, head over [here](https://github.com/brian112358/sgminer-x16r/releases) and grab the latest release for Windows. Make sure to install the [Visual C++ Redistributables (x86) 2017](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) if you don't have them already.
+
+If you're on Linux, you can `git clone` this repo and build it yourself!
 
 If you're updating from a previous release, make sure to extract it into a new folder or at least delete any `.bin` files (compiled OpenCL kernels) in your directory before copying over the new release.
 
