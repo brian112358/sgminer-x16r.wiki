@@ -6,7 +6,7 @@ Below are some common issues when running sgminer-x16r and some possible solutio
 
 Before you do anything else, add a `-L log.txt` argument to your startup command. This will enable logging, which can be very useful in debugging the problem.
 
-### sgminer hangs on "* using Jannsson 2.11"
+### sgminer hangs on "...using Jannsson ..."
 - The OpenCL kernels take several minutes to compile. Don't worry though, this should only happen the first time the miner starts up. Subsequent launches should only take a few seconds.
 
 ### sgminer immediately closes after running the startup script
