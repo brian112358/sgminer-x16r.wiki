@@ -7,7 +7,9 @@ If you're on Linux, you can `git clone` this repo and build it yourself!
 If you're updating from a previous release, make sure to extract it into a new folder or at least delete any `.bin` files (compiled OpenCL kernels) in your directory before copying over the new release.
 
 # Running the miner
-There should be an `example.bat` file in the Windows release archive, with some basic settings to get you started. Just fill out the pool address, username, and password arguments to get started! For reference, the contents are shown below:
+There should be an `example.bat` file in the Windows release archive, with some basic settings to get you started. Just fill out the pool address, username, and password arguments to get started! Keep in mind, the OpenCL kernels may take several minutes to compile the first time you run the miner. It'll be much faster for subsequent launches.
+
+For reference, the contents of the example Windows .bat file are shown below:
 
 ```
 setx GPU_FORCE_64BIT_PTR=1
