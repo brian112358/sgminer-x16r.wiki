@@ -12,7 +12,7 @@ There should be an `example.bat` file in the Windows release archive, with some 
 For reference, the contents of the example Windows .bat file are shown below:
 
 ```
-setx GPU_FORCE_64BIT_PTR=1
+setx GPU_FORCE_64BIT_PTR=0
 setx GPU_USE_SYNC_OBJECTS=1
 setx GPU_MAX_ALLOC_PERCENT=100
 setx GPU_SINGLE_ALLOC_PERCENT=100
@@ -26,7 +26,7 @@ Linux example startup script:
 
 ```
 #!/bin/bash
-export GPU_FORCE_64BIT_PTR=1
+export GPU_FORCE_64BIT_PTR=0
 export GPU_USE_SYNC_OBJECTS=1
 export GPU_MAX_ALLOC_PERCENT=100
 export GPU_SINGLE_ALLOC_PERCENT=100
