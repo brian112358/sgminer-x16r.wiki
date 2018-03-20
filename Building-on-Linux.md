@@ -1,5 +1,9 @@
 Steps:
 
+### 0. Get the AMD APP SDK
+
+Go [here](https://developer.amd.com/amd-accelerated-parallel-processing-app-sdk/) and grab the AMD APP SDK 3.0. Install it to `/opt/AMDAPPSDK-3.0`.
+
 ### 1. Clone
   ```
   git clone https://github.com/brian112358/sgminer-x16r
@@ -18,8 +22,10 @@ Steps:
   ```
   git submodule update --init --recursive
   ./autogen.sh
-  CFLAGS="-O2 -Wall -march=native" ./configure <options>
+  CFLAGS="-O2 -Wall -march=native -I/opt/AMDAPPSDK-3.0/include" ./configure <options>
   ```
+  If you installed the AMD APP SDK somewhere else, just modify the path in the `CFLAGS` string.
+
   Note: compiling does not work on gcc 7, so if you're on a system where the default gcc version is 7, make sure you have installed gcc 6 and specify so in your configure step:
   ```
   CFLAGS="-O2 -Wall -march=native" CC="/usr/bin/gcc-6"  ./configure
