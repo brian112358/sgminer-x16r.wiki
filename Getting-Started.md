@@ -12,11 +12,11 @@ There should be an `example.bat` file in the Windows release archive, with some 
 For reference, the contents of the example Windows .bat file are shown below:
 
 ```
-setx GPU_FORCE_64BIT_PTR=0
-setx GPU_USE_SYNC_OBJECTS=1
-setx GPU_MAX_ALLOC_PERCENT=100
-setx GPU_SINGLE_ALLOC_PERCENT=100
-setx GPU_MAX_HEAP_SIZE=100
+set GPU_FORCE_64BIT_PTR=0
+set GPU_USE_SYNC_OBJECTS=1
+set GPU_MAX_ALLOC_PERCENT=100
+set GPU_SINGLE_ALLOC_PERCENT=100
+set GPU_MAX_HEAP_SIZE=100
 
 :: Set the pool, username, and port here. All three arguments are required.
 sgminer.exe -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 18
