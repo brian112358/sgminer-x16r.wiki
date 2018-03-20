@@ -19,7 +19,7 @@ set GPU_SINGLE_ALLOC_PERCENT=100
 set GPU_MAX_HEAP_SIZE=100
 
 :: Set the pool, username, and port here. All three arguments are required.
-sgminer.exe -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 18
+sgminer.exe -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 19
 ```
 
 Linux example startup script:
@@ -31,7 +31,7 @@ export GPU_USE_SYNC_OBJECTS=1
 export GPU_MAX_ALLOC_PERCENT=100
 export GPU_SINGLE_ALLOC_PERCENT=100
 export GPU_MAX_HEAP_SIZE=100
-./sgminer -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 18
+./sgminer -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 19
 ```
 
 If you're having trouble starting up sgminer with these scripts, check out the [Troubleshooting](https://github.com/brian112358/sgminer-x16r/wiki/Troubleshooting) section.
