@@ -35,3 +35,7 @@ export GPU_MAX_HEAP_SIZE=100
 ```
 
 If you're having trouble starting up sgminer with these scripts, check out the [Troubleshooting](https://github.com/brian112358/sgminer-x16r/wiki/Troubleshooting) section.
+
+Once you have a stable configuration, check out the [Optimizing Hashrate](https://github.com/brian112358/sgminer-x16r/wiki/Optimizing-Hashrate) section for tips and tricks to getting the most performance out of your rig!
+
+If you've found this guide useful, and would like to support future development of this project, please consider donating to the donation addresses [here](https://github.com/brian112358/sgminer-x16r#donation-addresses).
