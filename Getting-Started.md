@@ -34,6 +34,8 @@ export GPU_MAX_HEAP_SIZE=100
 ./sgminer -k x16r -o stratum+tcp://pool.here:port -u user -p password -I 19
 ```
 
+Make sure to set the algorithm to `-k x16s` if you're planning on mining an x16s coin.
+
 If you're having trouble starting up sgminer with these scripts, check out the [Troubleshooting](https://github.com/brian112358/sgminer-x16r/wiki/Troubleshooting) section.
 
 Once you have a stable configuration, check out the [Optimizing Hashrate](https://github.com/brian112358/sgminer-x16r/wiki/Optimizing-Hashrate) section for tips and tricks to getting the most performance out of your rig!
