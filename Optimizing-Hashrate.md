@@ -10,6 +10,6 @@ Adding `-g 2` to the `sgminer` line will tell sgminer to use two CPU threads per
 
 ### Tweaking BIOS
 
-x16r uses core a lot more than memory (i.e. opposite of ETH). Thus, if you've previously flashed an ETH BIOS tweak to your AMD card, you will want to revert to stock BIOS settings.
+x16r and x16s use core a lot more than memory (i.e. opposite of ETH). Thus, if you've previously flashed an ETH BIOS tweak to your AMD card, you will want to revert to stock BIOS settings.
 
 Once you're at stock settings, you can try (slightly) increasing the core speed, and decreasing the memory speed. Results here are usually pretty marginal, however.
