@@ -13,3 +13,7 @@ Adding `-g 2` to the `sgminer` line will tell sgminer to use two CPU threads per
 x16r and x16s use core a lot more than memory (i.e. opposite of ETH). Thus, if you've previously flashed an ETH BIOS tweak to your AMD card, you will want to revert to stock BIOS settings.
 
 Once you're at stock settings, you can try (slightly) increasing the core speed, and decreasing the memory speed. Results here are usually pretty marginal, however.
+
+### Check your drivers
+
+Some people have reported getting better hashrates on the [August 23 Blockchain](https://support.amd.com/en-us/kb-articles/Pages/Radeon-Software-Crimson-ReLive-Edition-Beta-for-Blockchain-Compute-Release-Notes.aspx) drivers over the regular gaming/video-optimized drivers. Consider testing them out if you haven't already.
